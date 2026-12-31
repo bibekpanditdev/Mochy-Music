@@ -79,6 +79,11 @@
 </details>
 
 <details>
+  <summary>Q: iOS when?</summary>
+  <p>A: There's an unofficial iPhone version made by the community: <a href="https://github.com/bibekpanditdev/mochy-ios">mochy-ios</a>. It's still in development, and help is welcome!</p>
+</details>
+
+<details>
   <summary>Q: I hate this app, fix it!</summary>
   <p>A: Don't use the app then, nobody is forcing you to use it</p>
 </details>
